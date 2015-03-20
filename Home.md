@@ -7,7 +7,7 @@ Omorfi is free and open source project containing various tools and data for han
 3. an _autotools setup_ to build and install (or package, or deploy): the scripts, the database, and simple APIs / convenience processing tools
 3. a collection of relatively _simple APIs_ for a selection of languages and scripts to apply the NLP tools and access the database
 
-The NLP tools and their formats we produce are:
+The formats we produce are (links to free open source implementations included):
 
 1. lexc, as processed by [HFST](//hfst.sf.net) and [foma](//code.google.com/p/foma), to be used for *morphological analysis*, *stemming*, *segmentation*, *natural language generation*, *hyphenation* and as a basis for *language models*,
 2. [apertium](//sf.net/p/apertium), to be used for *machine translation*
