@@ -1,22 +1,19 @@
-# Introduction #
+# Introduction
 
-In order to cite omorfi in scientific context you need a reproducible version, but Google has discontinued the Download feature on Google code site! This page details the release process and gives information about citing omorfi in your research. This page may also be useful to you if you are a distribution packager seeking for stable point releases, though last I heard Linux distros are also steering towards using version control systems as packaging targets. Even in this case you may want to know about the stability criteria.
+In order to cite omorfi in scientific context you need to refer to a version that can be used to reproduce the exact results. This page details the release process and gives information about citing omorfi in your research. This page may also be useful to you if you are a distribution packager seeking for stable point releases, though last I heard Linux distros are also steering towards using version control systems as packaging targets. Even in this case you may want to know about the stability criteria.
 
-# Unstable / development versions #
+# Unstable / development versions
 
-Development is carried on google code's version control system git, you can always find the latest and greatest by cloning the git repo and building it from there. Follow the instructions in the **Source** tab section **Checkout** of this page (this may change as google code evolves). Read the ReadMe. Here's an example:
+Development is carried on github's version control system, you can always find the latest and greatest by cloning the git repo and building it from there. Follow the instructions on the  front page or google for git(hub) tutorial. Read the ReadMe. Here's an example:
 
 ```
-cat > ~/.netrc
-machine code.google.com login USERNAME password PASSWORD
-<CTRL-D>
-git clone https://code.google.com/p/omorfi/
+git clone https://github.com/flammie/omorfi.git
 cd omorfi
 less README
 [follow instructions]
 ```
 
-# Stable releases #
+# Stable releases
 
 Releases are considered stable when they fill following criteria:
 
@@ -25,13 +22,11 @@ Releases are considered stable when they fill following criteria:
   * Passes make check
   * spell-checker installation works with voikko, enchant
 
-If you have further requirements for stability, please submit an automated test case that can be run using the command `make check` or `make distcheck` during the release process. For examples, see `test/ftb-test.py`, `test/europarl-coverage.sh`, etc.
+If you have further requirements for stability, please submit an automated test case that can be run using the command `make check` or `make distcheck` during the release process. For examples, see `test/ftb-test.py`, `test/europarl-coverage.sh`, etc. *Anything that is not covered by an automated test case that is ran by `make check` may and will change between releases. If you rely on a feature, annotation or other stuff, create your test case asap.*
 
 ## Releases tagged in git ##
 
-Since **Google discontinued the downloads feature**, new releases are provided in git branch 'stable'. In order to use that, clone the repository from sources (as instructed above in [#Unstable](#Unstable.md)) and say `git checkout stable`.
-
-You may be able to download a package by navigating to tab **Source** section **Browse**, dropdown **Branch** or **Tag**, then link **Download** select either **zip** or **tar.gz**. This is subject to change as google code evolves, check the recent instructions from the google code's support.
+Each stable release is tagged in git with date identifier. There will also be a github "release" for each release newer than 20150000, for older ones you may need to dig Internet archive for google code remnants.
 
 ## Releases before 2014 ##
 
@@ -72,7 +67,3 @@ for f in src/morphology/hacks/*.lexc ; do cp -v $f ${f/-ftb3/} ; done
 The resulting tagging will be off for hacks but it's usable.
 
 For analysis and generation only, you may also download the automaton binary.
-
-<a href='Hidden comment: 
-vim: set ft=googlecodewiki:
-'></a>
