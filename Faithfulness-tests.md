@@ -1,4 +1,8 @@
-# Introduction #
+# Introduction
+
+One of the secondary goals for analysers built from omorfi data is to act as free/libre open source way to reproduce analyses in "gold" corpora for Finnish. Since most of the gold corpora have been made with commercial tools unavailable to us, without specs, we use automated tests to gauge how well can we even reproduce their results prior to disambiguation. This page lists automatic test results for those tests and discussion of whether we want to get 100 % recall or maintain correct readings in omorfi. We also provide ways to get to 100 % easily when needed
+
+## FTB 3.1 background
 
 The standard versions of omorfi in 2013–2015 use so-called FTB3.1 standard as a format for analyses. In this format, morphological analyses are encoded as string composed of a reconstructed lemma, followed by analysis tags separated by spaces. This document describes the differences from the official FTB3 format, the full description of the format can be found from [FTB web site](http://www.ling.helsinki.fi/kieliteknologia/tutkimus/treebank/index.shtml).
 
@@ -34,7 +38,7 @@ oikeuksiltaan oikeus N Abl Pl Px3
 ```
 
 
-# The tags #
+## FTB3.1 tags
 
 Extracted from our implementation:
 
@@ -50,24 +54,9 @@ Extracted from our implementation:
   Tra,  TrunCo,  V
 ```
 
-# Known differences #
+## FTB3.1 Known differences #
 
 The releases of omorfi follow a regression test of 90 % _recall_ for FTB3.1 tags. The results for 20141014 are (Work in Progress):
-
-| **Lines** | **Full matches** | **Lemma matches** | **Analyses match** | **Mismatched** | **No results** |
-|:----------|:-----------------|:------------------|:-------------------|:---------------|:---------------|
-| 76,369,439 | 68,000,879 | 2,604,581 | 1,552,020 | 1,206,452 | 3,005,507 |
-| 100.0 % | 89.0 % | 3.4 % | 2.0 % | 1.6 % | 3.9 % |
-
-Some of the mismatches documented further down can be deducted from the scores:
-  * `Forgn`: 285625
-  * `Adv Pos Man`: 517824
-  * `oli V Prt Act`: 86011
-
-| **Lines** | **Full matches** | **Lemma matches** | **Analyses match** | **Mismatched** | **No results** |
-|:----------|:-----------------|:------------------|:-------------------|:---------------|:---------------|
-| 75,479,979 | 68,000,879 | 2,298,104 | 1,552,020 | 812,694 | 2,816,282 |
-| 100.0 % | 90.1 % | 3.0 % | 2.0 % | 1.1 % | 3.7 % |
 
 
 The errors come mainly from following classes (the order of popularity per word-form):
@@ -92,10 +81,25 @@ Examples with counts (totals etc. as in table above)
 
 These are the top word-forms of the known mismatches, and the single word-forms alone attribute for 2.7 % of the errors
 
-# Getting 100 % recall for ftb3 #
+## Getting 100 % recall for ftb3
 
-If you are doing some stuff that requires 100 % recall, please collect the strings from `ftb3.1.conllx` (with awk oneliner or whatever), compile them with `hfst-fst2strings` and `hfst-disjunct` that to your `morphology.*.hfst`. Omorfi will likely not support FTB3's all quirks e.g. the ones mentioned above. If you find mismatch that can be reasonably fixed, report a bug preferably with `git format-patch` included.
+If you are doing some stuff that requires 100 % recall, please collect the strings from `ftb3.1.conllx` (with awk oneliner or whatever), compile them with `hfst-fst2strings` and `hfst-disjunct` that to your morphology `.hfst`. Omorfi will likely not support FTB3's all quirks e.g. the ones mentioned above. If you find mismatch that can be reasonably fixed, report a bug preferably with `git format-patch` included or use a github pull request.
 
-<a href='Hidden comment: 
-vim: set ft=googlecodewiki:
-'></a>
+# Automated test runs
+
+## 2014-04-01 FTB 3.1 (manual test)
+
+| **Lines** | **Full matches** | **Lemma matches** | **Analyses match** | **Mismatched** | **No results** |
+|:----------|:-----------------|:------------------|:-------------------|:---------------|:---------------|
+| 76,369,439 | 68,000,879 | 2,604,581 | 1,552,020 | 1,206,452 | 3,005,507 |
+| 100.0 % | 89.0 % | 3.4 % | 2.0 % | 1.6 % | 3.9 % |
+
+Some of the mismatches documented further down can be deducted from the scores:
+  * `Forgn`: 285625
+  * `Adv Pos Man`: 517824
+  * `oli V Prt Act`: 86011
+
+| **Lines** | **Full matches** | **Lemma matches** | **Analyses match** | **Mismatched** | **No results** |
+|:----------|:-----------------|:------------------|:-------------------|:---------------|:---------------|
+| 75,479,979 | 68,000,879 | 2,298,104 | 1,552,020 | 812,694 | 2,816,282 |
+| 100.0 % | 90.1 % | 3.0 % | 2.0 % | 1.1 % | 3.7 % |
