@@ -12,3 +12,9 @@ They are in ascending order by dates because I just >> the new results to the en
 
 * 1M tokens in 2043.2 equals 489.429 tokens per second
 
+## 2015-03-26 times
+
+## ftb3.1 
+
+* 1M tokens in 42.8417 equals 23341.8 tokens per second
+

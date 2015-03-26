@@ -1474,3 +1474,560 @@ Type Coverage:59.4100 %
 | 1357 |  από  |
 | 1344 |  lopull       |
 | 1344 |  L03  |
+## 2015-03-26 coverages
+
+### europarl-v7.fi-en.fi
+
+| Feature | Missed | Coverage | All |
+|:--------|-------:|---------:|----:|
+| Tokens  | 338810 |  99.1000 % | 37616194 |
+| Types   | 32593 | 95.8200 % | 778361 |
+
+#### 100 most common missing word-forms 
+
+| Frequency | Word-form |
+| 2741 | ulko |
+| 1098 | ssa |
+| 1072 | GUE/NGL-ryhmän |
+| 1023 | ALDE-ryhmän |
+| 991 | New |
+| 946 | Verts/ALE-ryhmän |
+| 893 | sosiaali |
+| 848 | Saddam |
+| 807 | teollis |
+| 793 | José |
+| 792 | of |
+| 759 | the |
+| 747 | Ashton |
+| 725 | OLAFin |
+| 686 | Patten |
+| 660 | Verheugen |
+| 657 | UEN-ryhmän |
+| 650 | 2007-2013 |
+| 629 | Fischler |
+| 618 | SIS |
+| 573 | Laekenin |
+| 571 | NATOn |
+| 559 | sta |
+| 540 | uhan |
+| 459 | IND/DEM-ryhmän |
+| 453 | SL |
+| 452 | BG |
+| 442 | Poettering |
+| 440 | kattavasti |
+| 432 | Frattini |
+| 431 | Barón |
+| 427 | for |
+| 414 | and |
+| 393 | Posselt |
+| 393 | Monti |
+| 391 | ta |
+| 384 | Barnier |
+| 384 | Alzheimerin |
+| 383 | Ecofin-neuvoston |
+| 378 | 25 jäsenvaltion |
+| 376 | sanotusti |
+| 375 | Santer |
+| 374 | European |
+| 372 |  toukokuuta |
+| 372 | Swoboda |
+| 371 | Saharov-palkinnon |
+| 369 | Aung |
+| 354 | sisä |
+| 352 | lle |
+| 345 | vuoden 2005 |
+| 344 | suunnattava |
+| 344 | Palacio |
+| 342 | Wallström |
+| 340 | Amnesty |
+| 336 | vuonna 2004 |
+| 333 | El |
+| 331 | vuoden 2006 |
+| 328 | Bolkesteinin |
+| 325 | EGR:n |
+| 325 | 2000-2006 |
+| 323 | stä |
+| 317 | Natura 2000 |
+| 316 | Cohn-Bendit |
+| 315 | Lamy |
+| 313 | zu |
+| 312 | Ferrero-Waldner |
+| 310 | EMUn |
+| 306 | Graefe |
+| 301 | lla |
+| 299 | EGR |
+| 297 | S&D-ryhmän |
+| 294 | Reding |
+| 294 | Life |
+| 293 | iin |
+| 292 | Romano |
+| 284 | vuonna 2005 |
+| 284 | Vitorino |
+| 283 | Swobodan |
+| 283 | KOM(2001 |
+| 281 |  maaliskuuta |
+| 280 | Sarkozy |
+| 279 | Bögen |
+| 276 | Hamas |
+| 275 |  lokakuuta |
+| 272 | vuonna 2003 |
+| 271 | vuoteen 2010 |
+| 271 | González |
+| 269 | Lehnen |
+| 268 | Corbettin |
+| 268 | Barrot |
+| 263 | T?et?enian |
+| 257 | Elmar |
+| 256 | Verheugenin |
+| 253 | Kambod |
+| 252 | Milosevi |
+| 252 | Méndez |
+| 252 | Jarzembowski |
+| 246 | Europe |
+| 245 | Schreyer |
+| 245 | Prestigen |
+
+### fiwiki-latest-pages-articles
+
+| Feature | Missed | Coverage | All |
+|:--------|-------:|---------:|----:|
+| Tokens  | 3926532 |  93.4700 % | 60129188 |
+| Types   | 404763 | 87.7300 % | 3297519 |
+
+#### 100 most common missing word-forms 
+
+| Frequency | Word-form |
+| 45248 | The |
+| 45195 | of |
+| 34418 | the |
+| 20643 | New |
+| 17643 | and |
+| 17555 | HMS |
+| 15252 | http |
+| 12814 | UTC |
+| 11343 | EEST |
+| 8640 | EET |
+| 6140 | World |
+| 5788 | for |
+| 5545 | Records |
+| 4560 | St |
+| 4017 | You |
+| 3923 | Music |
+| 3579 | Red |
+| 3445 | is |
+| 3131 | National |
+| 2873 | vuosis |
+| 2856 | vuosie |
+| 2725 | &#124 |
+| 2585 | with |
+| 2537 | Big |
+| 2480 | Golden |
+| 2413 | Blue |
+| 2396 | by |
+| 2390 | Club |
+| 2338 | 2008–2009 |
+| 2319 | Recordsin |
+| 2246 | All |
+| 2208 | 2007–2008 |
+| 2184 | 2009–2010 |
+| 2170 | from |
+| 2165 | One |
+| 2165 | El |
+| 2163 | Star |
+| 2089 | 10 000 |
+| 2051 | 2010–2011 |
+| 2049 | that |
+| 2003 | o.s |
+| 1981 | des |
+| 1965 | 2006–2007 |
+| 1877 | Night |
+| 1860 | 2011–2012 |
+| 1841 | Pohjois |
+| 1837 | Team |
+| 1827 | Park |
+| 1819 | :n |
+| 1799 | Serie |
+| 1798 | engl |
+| 1795 | Lake |
+| 1788 | Air |
+| 1785 | Life |
+| 1775 | 2005–2006 |
+| 1762 | 5 000 |
+| 1741 | suom |
+| 1730 | Street |
+| 1694 | PlayStation |
+| 1674 | death |
+| 1668 | be |
+| 1645 | 1 500 |
+| 1643 | Time |
+| 1633 | Hockey |
+| 1625 | Your |
+| 1621 | och |
+| 1620 | Group |
+| 1617 | du |
+| 1599 | black |
+| 1586 | 3 000 |
+| 1578 | 2012–2013 |
+| 1576 | Fort |
+| 1561 | Little |
+| 1555 | Tour |
+| 1555 | Force |
+| 1546 | Is |
+| 1535 | °C |
+| 1530 | Billboard |
+| 1510 | José |
+| 1487 | Billy |
+| 1475 | League |
+| 1471 | Jr |
+| 1454 | Of |
+| 1435 | Company |
+| 1431 | British |
+| 1422 | Dark |
+| 1416 | This |
+| 1406 | “ |
+| 1377 | Nick |
+| 1351 | School |
+| 1347 | Al |
+| 1345 | 2004–2005 |
+| 1335 | nyk |
+| 1334 | Fameen |
+| 1334 | 2013–2014 |
+| 1322 | Bay |
+| 1314 | Las |
+| 1301 | hard |
+| 1294 | Port |
+| 1291 | an |
+
+### ftb3.1
+
+| Feature | Missed | Coverage | All |
+|:--------|-------:|---------:|----:|
+| Tokens  | 2440935 |  96.8100 % | 76369439 |
+| Types   | 205124 | 87.5600 % | 1648417 |
+
+#### 100 most common missing word-forms 
+
+| Frequency | Word-form |
+| 33216 | the |
+| 30392 | of |
+| 22408 | and |
+| 9051 | ex |
+| 8663 | for |
+| 7718 | des |
+| 6051 | amp |
+| 5287 | du |
+| 4751 | à |
+| 4703 | le |
+| 4489 | p.m |
+| 4409 | 31.12.2008 |
+| 4039 | http |
+| 3974 | The |
+| 3874 | les |
+| 3836 | by |
+| 3701 | with |
+| 3382 | PIC |
+| 3349 | A01 |
+| 3319 | Ltd |
+| 3302 | die |
+| 3242 | is |
+| 3101 | L02 |
+| 3042 | be |
+| 3011 | European |
+| 3003 | und |
+| 2705 | της |
+| 2517 | και |
+| 2488 | na |
+| 2440 | lt |
+| 2413 | Bank |
+| 2399 | que |
+| 2246 | nr |
+| 2186 | europa.eu.int |
+| 2145 | pic |
+| 2132 | an |
+| 2130 | that |
+| 2094 | comm |
+| 2069 | L04 |
+| 2067 | 2007—2013 |
+| 2043 | un |
+| 2030 | L01 |
+| 1950 | την |
+| 1941 | του |
+| 1890 | a. |
+| 1825 | mod |
+| 1791 | New |
+| 1751 | το |
+| 1749 | dans |
+| 1732 | für |
+| 1718 | della |
+| 1685 | pour |
+| 1667 | state |
+| 1665 | των |
+| 1639 | Fax |
+| 1620 | 1.1.2007 |
+| 1604 | County |
+| 1601 | b. |
+| 1599 | will |
+| 1582 | που |
+| 1547 | this |
+| 1524 | st |
+| 1497 | are |
+| 1497 | Act |
+| 1463 | S.A |
+| 1461 | A00 |
+| 1459 | het |
+| 1430 | για |
+| 1416 | να |
+| 1414 | Limited |
+| 1408 | ta |
+| 1404 | from |
+| 1400 | 1.1.2006– |
+| 1399 | eG |
+| 1365 | 01.01.2006- |
+| 1356 | een |
+| 1346 | η |
+| 1344 | L03 |
+| 1344 | il |
+| 1343 | από |
+| 1329 | ssa |
+| 1297 | add |
+| 1293 | με |
+| 1287 | 32-2 |
+| 1274 | voor |
+| 1273 | Tel |
+| 1270 | LOOPU |
+| 1268 | not |
+| 1264 | which |
+| 1250 | Nr |
+| 1203 | general |
+| 1182 | Société |
+| 1166 | S00 |
+| 1152 | SIS |
+| 1149 | other |
+| 1149 | OLAFin |
+| 1134 | under |
+| 1131 | une |
+| 1130 | Classification |
+| 1130 | che |
+
+### gutenberg-fi
+
+| Feature | Missed | Coverage | All |
+|:--------|-------:|---------:|----:|
+| Tokens  | 1288462 |  97.1600 % | 45368099 |
+| Types   | 147351 | 90.9300 % | 1623042 |
+
+#### 100 most common missing word-forms 
+
+| Frequency | Word-form |
+| 7814 | ett'ei |
+| 2488 | d'Artagnan |
+| 2123 | j.n.e |
+| 2009 | by |
+| 1941 | huoneesen |
+| 1901 | of |
+| 1676 | y.m |
+| 1628 | ett'en |
+| 1590 | -Ei |
+| 1517 | mr |
+| 1470 | ol |
+| 1462 | ainoasti |
+| 1426 | waan |
+| 1409 | jok |
+| 1389 | kiini |
+| 1272 | parooni |
+| 1255 | jälellä |
+| 1211 | oisi |
+| 1174 | och |
+| 1163 | viel |
+| 1130 | Mit |
+| 1121 | wielä |
+| 1108 | -ja |
+| 1079 | vaikk'ei |
+| 1058 | s.o |
+| 1048 | St |
+| 1024 | Aramis |
+| 994 | -Niin |
+| 976 | don |
+| 975 | yht'aikaa |
+| 969 | Natasha |
+| 953 | Project |
+| 953 | End |
+| 948 | oliwat |
+| 944 | Produced |
+| 935 | Kenelm |
+| 926 | the |
+| 917 | -No |
+| 904 | osotti |
+| 903 | --sanoi |
+| 903 | -En |
+| 894 | vaikk |
+| 887 | sill'aikaa |
+| 880 | Uli |
+| 879 | Jurgis |
+| 875 | ett'eivät |
+| 869 | Monte-Cristo |
+| 866 | Paganel |
+| 862 | Vaikk |
+| 856 | senjälkeen |
+| 847 | mit |
+| 822 | Mabel |
+| 818 | Kirj |
+| 814 | SOLNESS |
+| 810 | à |
+| 802 | osottaa |
+| 801 | Villefort |
+| 797 | Lents |
+| 796 | kaikk |
+| 795 | Smoke |
+| 779 | jälestä |
+| 774 | Bertelsköld |
+| 772 | Vinitius |
+| 759 | Viel |
+| 758 | mrs |
+| 756 | Il |
+| 754 | Jesus |
+| 753 | vv |
+| 748 | Gutenberg |
+| 743 | ain |
+| 740 | Gervaise |
+| 736 | -Se |
+| 733 | EBook |
+| 728 | -Minä |
+| 728 | Mathieu |
+| 726 | -Ja |
+| 725 | Portos |
+| 720 | kysäsi |
+| 719 | mailman |
+| 718 | -Mitä |
+| 717 | Emilio |
+| 715 | kauvas |
+| 708 | samoinkuin |
+| 706 | D'Artagnan |
+| 702 | Siell |
+| 688 | Siks |
+| 684 | vähäsen |
+| 681 | Danglars |
+| 673 | Raskolnikov |
+| 662 | Suom |
+| 654 | erääsen |
+| 649 | le |
+| 640 | HILDE |
+| 624 | Mik |
+| 620 | Kuink |
+| 616 | Morrel |
+| 615 | Denise |
+| 606 | Lucy |
+| 604 | Kaikk |
+| 604 | des |
+
+### jrc-fi
+
+| Feature | Missed | Coverage | All |
+|:--------|-------:|---------:|----:|
+| Tokens  | 2752471 |  94.2300 % | 47687902 |
+| Types   | 229089 | 82.9000 % | 1339269 |
+
+#### 100 most common missing word-forms 
+
+| Frequency | Word-form |
+| 34629 | the |
+| 31456 | of |
+| 23079 | and |
+| 17109 | EUR/100 |
+| 11418 | p.m |
+| 9198 | ex |
+| 8768 | for |
+| 7959 | des |
+| 5531 | du |
+| 4863 | à |
+| 4627 | le |
+| 4409 | 31.12.2008 |
+| 4399 | EUR/t |
+| 4239 | http |
+| 4011 | The |
+| 4002 | les |
+| 3957 | by |
+| 3877 | PIC |
+| 3772 | with |
+| 3554 | Ltd |
+| 3489 | die |
+| 3350 | A01 |
+| 3304 | is |
+| 3140 | be |
+| 3118 | amp |
+| 3101 | L02 |
+| 3073 | und |
+| 3025 | European |
+| 2962 | 91/414/ETY |
+| 2759 | της |
+| 2565 | mod |
+| 2502 | και |
+| 2445 | que |
+| 2418 | Bank |
+| 2324 | na |
+| 2319 | 1999/468/EY |
+| 2292 | nr |
+| 2230 | 2006/C |
+| 2198 | KOM(2005 |
+| 2176 | that |
+| 2114 | 30.4.2004 |
+| 2069 | L04 |
+| 2044 | την |
+| 2030 | L01 |
+| 2021 | pic |
+| 2010 | :a |
+| 1988 | 1784/2003 |
+| 1958 | un |
+| 1955 | του |
+| 1867 | milj |
+| 1836 | 1782/2003 |
+| 1818 | an |
+| 1805 | für |
+| 1801 | Fischer |
+| 1797 | dans |
+| 1781 | Boel |
+| 1775 | το |
+| 1753 | della |
+| 1744 | Mariann |
+| 1728 | 1.1.2006 |
+| 1720 | pour |
+| 1712 | :n |
+| 1683 | 70/156/ETY |
+| 1671 | των |
+| 1669 | 26.6.1999 |
+| 1664 | 1.1.2007 |
+| 1659 | will |
+| 1638 | EUR/kg |
+| 1627 | Fax |
+| 1613 | 3223/94 |
+| 1604 | this |
+| 1598 | County |
+| 1595 | 2007–2013 |
+| 1594 | S.A |
+| 1590 | που |
+| 1578 | 1260/2001 |
+| 1530 | are |
+| 1520 | het |
+| 1507 | p/st |
+| 1481 | from |
+| 1479 | 1255/1999 |
+| 1461 | A00 |
+| 1438 | Limited |
+| 1431 | KOM(2004 |
+| 1431 | 139/2004 |
+| 1430 | για |
+| 1416 | να |
+| 1414 | Act |
+| 1401 | eG |
+| 1396 | il |
+| 1393 | 21.10.2003 |
+| 1385 | KOM(2006 |
+| 1366 | 01.01.2006 |
+| 1357 | από |
+| 1344 | lopull |
+| 1344 | L03 |
+| 1343 | η |
+| 1343 | 2005/C |
+| 1322 | 1493/1999 |
+| 1312 | LOOPU |
+
