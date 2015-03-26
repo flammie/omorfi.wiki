@@ -5,3 +5,10 @@ While omorfi does not directly produce any finite-state automata etc. software, 
 # Automated tests
 
 They are in ascending order by dates because I just >> the new results to the end of the file.
+
+## 2014-10-04 (manually)
+
+### ftb3.1 times
+
+* 1M tokens in 2043.2 equals 489.429 tokens per second
+
