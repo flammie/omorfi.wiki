@@ -1,0 +1,38 @@
+
+```
+OMORFI-SEGMENT(1)                User Commands                OMORFI-SEGMENT(1)
+
+
+
+NAME
+       omorfi-segment - segment Finnish word-forms into morphs using omorfi
+
+SYNOPSIS
+       omorfi-segment.sh [OPTION] [FILENAME...]
+
+DESCRIPTION
+       Segments running text using omorfi automata and hfst tools
+
+       -h, --help
+              Print this help dialog
+
+       -V, --version
+              Print version info
+
+       -v, --verbose
+              Print verbosely while processing
+
+       If no FILENAMEs are given, input is read from standard input.  This pro‐
+       gram uses hfst-lookup
+
+COPYRIGHT
+       Copyright © 2015 Omorfi contributors Licence GPLv3: GNU  GPL  version  3
+       <http://gnu.org/licenses/gpl.html>
+       This  is  free  software:  you  are  free to change and redistribute it.
+       There is NO WARRANTY, to the extent permitted by law.
+
+
+
+OMORFI                             March 2015                 OMORFI-SEGMENT(1)
+```
+
