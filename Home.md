@@ -2,7 +2,7 @@
 
 Omorfi is free and open source project containing various tools and data for handling Finnish texts in a linguistically motivated manner. The main components of this repository are:
 
-1. _a lexical database_ containing hundreds of thousands of words (c.f. [lexical-statistics](Lexical_statistics))
+1. _a lexical database_ containing hundreds of thousands of words (c.f. [lexical statistics](Lexical-statistics))
 2. a collection of _scripts_ to convert lexical database into formats used by upstream NLP tools (c.f. [lexical processing](Database-processing))
 3. an _autotools setup_ to build and install (or package, or deploy): the scripts, the database, and simple APIs / convenience processing tools
 3. a collection of relatively _simple APIs_ for a selection of languages and scripts to apply the NLP tools and access the database
