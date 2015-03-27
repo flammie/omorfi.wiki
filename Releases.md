@@ -28,6 +28,8 @@ If you have further requirements for stability, please submit an automated test 
 
 Each stable release is tagged in git with date identifier. There will also be a github "release" for each release newer than 20150000, for older ones you may need to dig Internet archive for google code remnants.
 
+Check [my google drive folder](https://drive.google.com/folderview?id=0B0mwtwYJPKaPY0RZQ09LVlRyZVU&usp=sharing) for some _unofficial_ binaries and packages.
+
 ## Releases before 2014 ##
 
 **This is for seriously outdated versions, for reproducibility.**
