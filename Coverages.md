@@ -1486,6 +1486,7 @@ Type Coverage:59.4100 %
 #### 100 most common missing word-forms 
 
 | Frequency | Word-form |
+|----------:|:----------|
 | 2741 | ulko |
 | 1098 | ssa |
 | 1072 | GUE/NGL-ryhmän |
@@ -1597,6 +1598,7 @@ Type Coverage:59.4100 %
 #### 100 most common missing word-forms 
 
 | Frequency | Word-form |
+|----------:|:----------|
 | 45248 | The |
 | 45195 | of |
 | 34418 | the |
@@ -1708,6 +1710,7 @@ Type Coverage:59.4100 %
 #### 100 most common missing word-forms 
 
 | Frequency | Word-form |
+|----------:|:----------|
 | 33216 | the |
 | 30392 | of |
 | 22408 | and |
@@ -1819,6 +1822,7 @@ Type Coverage:59.4100 %
 #### 100 most common missing word-forms 
 
 | Frequency | Word-form |
+|----------:|:----------|
 | 7814 | ett'ei |
 | 2488 | d'Artagnan |
 | 2123 | j.n.e |
@@ -1930,6 +1934,7 @@ Type Coverage:59.4100 %
 #### 100 most common missing word-forms 
 
 | Frequency | Word-form |
+|----------:|:----------|
 | 34629 | the |
 | 31456 | of |
 | 23079 | and |
@@ -2030,4 +2035,3 @@ Type Coverage:59.4100 %
 | 1343 | 2005/C |
 | 1322 | 1493/1999 |
 | 1312 | LOOPU |
-
