@@ -115,6 +115,7 @@ Some of the mismatches documented further down can be deducted from the scores:
 #### 100 most common mismatches 
 
 | Mismatch TYPE | Frequency | Word form | FTB 3.1 | (First reading) |
+|:--------------|----------:|:----------|:--------|:----------------|
 | NOANALMATCH: | 46144 | eikä | CC Neg Sg3 Foc_kA | ei V Neg Sg3 Foc_kA |
 | NOANALMATCH: | 22307 | ollen | V Inf2 Act Man | olla V Inf2 Act Ins |
 | NOANALMATCH: | 14938 | täällä | Adv Ade | täällä Adv Dem Ade |
