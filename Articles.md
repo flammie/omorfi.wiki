@@ -1,28 +1,67 @@
-# Introduction #
+# Scholarly (and otherwise) papers on omorfi
 
-This is a collection of scientific work describing or using omorfi. If you find something is missing, please notify us on the google groups or other means.
+This is a collection of scientific work describing or using omorfi. If you find
+something is missing, please notify us on the google groups or other means.
 
-To get BibTeX or other formats of citations, feel free to use the [google scholar](http://scholar.google.com) system, or [university of helsinki citation database at tuhat](http://tuhat.it.helsinki.fi).
+To get BibTeX or other formats of citations, feel free to use the [google
+scholar](http://scholar.google.com) system.
 
 # Papers about omorfi #
 
-When citing omorfi, use one of texts below, or direct URL and software version as reference if your publication allows it. In all cases, try to specify the URL and either version number (such as 20121226) or version control system identification (git hash) for versions outside distribution cycle)
+Please use one of the following papers as citation for all academic work using
+omorfi, the latest should be preferred unless there's a reason not to. Always
+favour making you research reproducible by including URL to omorfi repository
+and state the exact version of omorfi you have used, with either release tag
+or other version control system identification (such as git hash).
 
-  1. **Tommi Pirinen (2008)**, _Suomen kielen äärellistilainen automaattinen morfologinen analyysi avoimen lähdekoodin menetelmin_, Master's Thesis, University of Helsinki (in Finnish)
-  1. **Tommi A Pirinen (2011)** _Modularisation of Finnish Finite-State Language Description—Towards Wide Collaboration in Open Source Development of Morphological Analyser_ in Proceedings of Nodalida 2011 (18).
+1. **Tommi A Pirinen (2015)** _Omorfi–Open morphology of Finnish_ in 
+   **forthcoming** Proceedings of Nodalida 2015.
+1. **Tommi A Pirinen (2011)** _Modularisation of Finnish Finite-State Language
+   Description—Towards Wide Collaboration in Open Source Development of
+   Morphological Analyser_ in Proceedings of Nodalida 2011 (18).
+1. **Tommi Pirinen (2008)**, _Suomen kielen äärellistilainen automaattinen
+   morfologinen analyysi avoimen lähdekoodin menetelmin_, Master's Thesis,
+   University of Helsinki (in Finnish)
 
 # Papers using omorfi #
 
-  1. **Tommi A Pirinen, Sam Hardwick (2012)**, _Effect of Language and Error Models on Efficiency of Finite-State Spell-Checking and Correction_, in Proceedings of 10th International Workshop on Finite-State Methods and/in Natural Language Processing FSMNLP 2012
-  1. **Tommi A Pirinen, Miikka Silfverberg (2012)**, _Improving Finite-State Spell-Checker Suggestions with Part-of-Speech N-grams_ in Proceedings of International Conference on Intelligent Text Processing and Computational Linguistics CICLING 2012
-  1. **Miikka Silfverberg, Mirka Hyvärinen, Tommi A Pirinen (2011b)**, _Improving Predictive Entry of Finnish Text Messages using IRC Logs_ in Proceedings of the Computational Linguistics-Applications Conference 2011, ISBN: 978-83-60810-47-7.
-  1. **Kristiina Muhonen, Tanja Purtonen (2012)**, _Rule-Based Detection of Clausal Coordinate Ellipsis_ in LREC 2012
-  1. **Kristiina Muhonen, Tanja Purtonen (2012)**, _Detecting Semantic Ambiguity: Alternative Readings in Treebanks_
-  1. **A Clifton, A Sarkan**, _Morphology Generation for Statistical Machine Translation_
-  1. **E. Ahonen, Eero Hyvönen (2009)**, _Publishing Historical Texts on the Semantic Web-A Case Study_, in Semantic Computing, 2009. ICSC'09.
-  1. **Reetta Sinkkilä, O. Suominen, E. Hyvönen**, _Automatic semantic subject indexing of web documents in highly inflected languages_, The Semantic Web: Research and …, 2011
-  1. **Bernd Bohnet, Joakim Nivre, Igor Boguslavsky, Filip Ginter and Jan Hajič** (2013), _Joint Morphological and Syntactic Analysis for Richly Inflected Languages_ in Transactions of the Association for Computational Linguistics
-  1. **Tommi A Pirinen** (2014), _Weighted Finite-State Methods for Spell-Checking and Correction_, PhD thesis
-  1. **Tommi A Pirinen** (2014), _State-of-the-Art in Weighted Finite-State Spell-Checking_, in CICLing 2014, proceedings in LNCS
+This list is most likely not complete, please suggest additions if you have any.
 
-... for further results, see http://scholar.google.fi/scholar?q=omorfi
+1. **Tommi A Pirinen** (2014), _Weighted Finite-State Methods for
+  Spell-Checking and Correction_, PhD thesis
+1. **Tommi A Pirinen** (2014), _State-of-the-Art in Weighted
+   Finite-State Spell-Checking_, in CICLing 2014, proceedings in LNCS
+1. **Bernd Bohnet, Joakim Nivre, Igor Boguslavsky, Filip Ginter and Jan Hajič**
+  (2013), _Joint Morphological and Syntactic Analysis for Richly Inflected
+  Languages_ in Transactions of the Association for Computational Linguistics
+1. **Kristiina Muhonen, Tanja Purtonen (2012)**, _Rule-Based Detection of
+   Clausal Coordinate Ellipsis_ in LREC 2012
+1. **Kristiina Muhonen, Tanja Purtonen (2012)**, _Detecting Semantic Ambiguity:
+   Alternative Readings in Treebanks_
+1. **Tommi A Pirinen, Sam Hardwick (2012)**, _Effect of Language and Error
+   Models on Efficiency of Finite-State Spell-Checking and Correction_, in
+   Proceedings of 10th International Workshop on Finite-State Methods
+   and/in Natural Language Processing FSMNLP 2012
+1. **Tommi A Pirinen, Miikka Silfverberg (2012)**, _Improving Finite-State
+   Spell-Checker Suggestions with Part-of-Speech N-grams_ in Proceedings of
+   International Conference on Intelligent Text Processing and Computational
+   Linguistics CICLING 2012
+1. **Reetta Sinkkilä, O. Suominen, E. Hyvönen (2011)**, _Automatic semantic subject
+   indexing of web documents in highly inflected languages_, The Semantic Web:
+   Research and …, 2011
+1. **Miikka Silfverberg, Mirka Hyvärinen, Tommi A Pirinen (2011)**, 
+   _Improving Predictive Entry of Finnish Text Messages using IRC Logs_ in
+   Proceedings of the Computational Linguistics-Applications Conference 2011.
+1. **Ann Clifton, Anoop Sarkar (2011)**. _Combining morpheme-based machine
+   translation with post-processing morpheme prediction_, in Proceedings of
+   the 49th Annual Meeting of the Association for Computational Linguistics:
+   Human Language Technologies, ACL 2011.
+1. **Ann Clifton, Anoop Sarkan**, _Morphology Generation for Statistical Machine
+   Translation_
+1. **Ann Clifton (2010)**. _Unsupervised Morphological Segmentation For
+   Statistical Machine Translation_ Doctoral dissertation, Simon Fraser
+   University.
+1. **E. Ahonen, Eero Hyvönen (2009)**, _Publishing Historical Texts on the
+   Semantic Web-A Case Study_, in Semantic Computing, 2009. ICSC'09.
+
+for further results, see http://scholar.google.fi/scholar?q=omorfi
