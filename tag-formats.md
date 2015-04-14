@@ -8,9 +8,9 @@ The formats are generated from common source in two different ways: _during
 compilation_ to create easy-to-use, separate distributable automata, and
 _during run-time_, which allows more freedom to tweak the analyses,
 tokenisations, recasing, etc., but is tied to our APIs for corpus data
-processing. The following figure captures this process:
-
-![https://github.com/flammie/omorfi/blob/master/doc/omorfi-tagchart.svg](https://github.com/flammie/omorfi/blob/master/doc/omorfi-tagchart.svg)
+processing. [This
+figure](https://github.com/flammie/omorfi/blob/master/doc/omorfi-tagchart.svg)
+shows the interactions.
 
 The core tagsets currently supported and backed up with automatic test suites
 are: _omor_ and _ftb3.1_. The _omor_ tagset is semi-internal to omorfi, will
