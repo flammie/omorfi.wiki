@@ -10,7 +10,7 @@ _during run-time_, which allows more freedom to tweak the analyses,
 tokenisations, recasing, etc., but is tied to our APIs for corpus data
 processing. The following figure captures this process:
 
-![https://raw.githubusercontent.com/flammie/omorfi/master/doc/omorfi-tagchart.svg](https://raw.githubusercontent.com/flammie/omorfi/master/doc/omorfi-tagchart.svg)
+![https://github.com/flammie/omorfi/blob/master/doc/omorfi-tagchart.svg](https://github.com/flammie/omorfi/blob/master/doc/omorfi-tagchart.svg)
 
 The core tagsets currently supported and backed up with automatic test suites
 are: _omor_ and _ftb3.1_. The _omor_ tagset is semi-internal to omorfi, will
