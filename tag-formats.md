@@ -1,10 +1,30 @@
-# Introduction #
+# Different tag, analysis and output formats in omorfi
 
-This document shows tables of some correspondences of analyses in different formats. For design background, read AnalysisPossibilities.
+This document explains some correspondences of the analyses in different
+formats. The linguistic backgrounds can be found in the [analysis 
+possibilities](Tagging-possibilities) document. 
 
-There are at least following main formats: FTB3.1 is the current default and tries to match what is released in FinnTreeBank version 3.1. Omor tagset has been used internally by omorfi developers but nowhere else. Apertium is used in apertium's Finnish translation pairs. Tags are in alphabetic order of FTB3.1, the tags in omor not in FTB in alphabetical order and so forth. A – is used to denote an empty tag
+The formats are generated from common source in two different ways: _during
+compilation_ to create easy-to-use, separate distributable automata, and
+_during run-time_, which allows more freedom to tweak the analyses,
+tokenisations, recasing, etc., but is tied to our APIs for corpus data
+processing. The following figure captures this process:
 
-The FTB tags are the default, to get omor tagset `configure --enable-tagset=omor`, apertium tagset is found in the apertium monodix file and gtdivvun is available from http://giellatekno.uit.no.
+![https://raw.githubusercontent.com/flammie/omorfi/master/doc/omorfi-tagchart.svg](https://raw.githubusercontent.com/flammie/omorfi/master/doc/omorfi-tagchart.svg)
+
+The core tagsets currently supported and backed up with automatic test suites
+are: _omor_ and _ftb3.1_. The _omor_ tagset is semi-internal to omorfi, will
+change between releases, and may be rewritten at any time. It is not _nice to
+read_ for humans. FTB3.1 is governed by an external standard and thus will not
+change between our releases.
+
+The auxiliary formats used include: _apertium_ for RBMT with apertium software,
+_giella_, for integration with _giellatekno / UiT / divvun_ infra, _vislcg3_
+for integration with VISL CG3 software and TDT for Turku Dependency Treebank
+compatibility.
+
+
+## Main tagset table
 
 | **FTB 3.1** | **omor** | **apertium** | **gtdivvun** | **Explanation** |
 |:------------|:---------|:-------------|:-------------|:----------------|
@@ -140,9 +160,10 @@ The FTB tags are the default, to get omor tagset `configure --enable-tagset=omor
 | – | `[GUESS=COMPOUND]` | - | – | Omor: root is dynamically compounded |
 | – | `[GUESS=DERIVE]` | – | – | Omor: root is dynamically derived |
 
-Some tags are only available for special applications with specific configure options.
+Some tags are only available for special applications with specific configure
+options.
 
-## Analysis for allomorph variation within morpheme ##
+## Analysis for allomorph variation within morpheme
 
 This is required to have bijective 1:1 mapping between surface strings and
 analyses, for when generation needs to generate only one form or the generated
@@ -169,7 +190,7 @@ Par` but some applications need to tell them apart.
 > - `[ALLO=VN]`
 > - `[FILTER=NO_PROC]`
 
-## Proper noun classification ##
+## Proper noun classification
 
 More detailed proper noun classification to be used e.g. in Named Entity Recognition.
 Can be enabled with `configure --enable-tagset=omor+propers`.
@@ -185,7 +206,7 @@ Can be enabled with `configure --enable-tagset=omor+propers`.
 > - `[PROPER=CULTGRP]`
 > - `[PROPER=ARTWORK]`
 
-## Semantics ##
+## Semantics
 
 Some semantic tags may be used in constraint grammars, etc.
 Can be enabled with `configure --enable-tagset=omor+semantics`.
@@ -205,9 +226,11 @@ Can be enabled with `configure --enable-tagset=omor+semantics`.
 > - `[SEM=MALE]`
 > - `[SEM=FEMALE]`
 
-## Old dictionary classification ##
+## Old dictionary classification
 
-If you are interested in the paradigms as they are in the official dictionary, an `omor` based tagset with KTN (paradigm) and KAV (gradation) codes can be enabled with `configure --enable-tagset=omor+ktnkav`.
+If you are interested in the paradigms as they are in the official dictionary,
+an `omor` based tagset with KTN (paradigm) and KAV (gradation) codes can be
+enabled with `configure --enable-tagset=omor+ktnkav`.
 
 > - `[KTN=1]`
 > - `[KTN=2]`
@@ -305,12 +328,3 @@ If you are interested in the paradigms as they are in the official dictionary, a
 > - `[KAV=P]`
 > - `[KAV=T]`
 
-## Google Universal POS set ##
-
-Can be enabled with `configure --enable-tagset=google`.
-
-
-
-<a href='Hidden comment: 
-vim: set ft=googlecodewiki:
-'></a>
