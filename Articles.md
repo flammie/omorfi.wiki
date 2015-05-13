@@ -14,8 +14,7 @@ favour making you research reproducible by including URL to omorfi repository
 and state the exact version of omorfi you have used, with either release tag
 or other version control system identification (such as git hash).
 
-1. **Tommi A Pirinen (2015)** _Omorfi–Open morphology of Finnish_ in 
-   **forthcoming** Proceedings of Nodalida 2015.
+1. **Tommi A Pirinen (2015)** _Omorfi—Free and open source morphological lexical database for Finnish_, in Proceedings of the 20th Nordic Conference of Computational Linguistics, NODALIDA 2015. http://www.ep.liu.se/ecp_article/index.en.aspx?issue=109;article=044
 1. **Tommi A Pirinen (2011)** _Modularisation of Finnish Finite-State Language
    Description—Towards Wide Collaboration in Open Source Development of
    Morphological Analyser_ in Proceedings of Nodalida 2011 (18).
