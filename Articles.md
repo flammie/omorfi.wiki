@@ -26,6 +26,10 @@ or other version control system identification (such as git hash).
 
 This list is most likely not complete, please suggest additions if you have any.
 
+1. **Sampo Pyysalo** (2015) _Universal Dependencies for Finnish_, In: Nordic Conference of Computational Linguistics NODALIDA
+1. **Silfverberg, Miikka, and Jack Rueter** (2015) _Can Morphological Analyzers Improve the Quality of Optical Character Recognition?._ in: First International Workshop of Computational Linguistics for Uralic Languages, Septentrio Conference Series. No. 2, 2015.
+1. **Eetu Mäkelä**. (2014) _Combining a rest lexical analysis web service with sparql for mashup semantic annotation from text_. In: The Semantic Web: ESWC 2014 Satellite Events.
+1. **Jenna Kanerva** et al. (2014), _Syntactic n-gram collection from a large-scale corpus of internet Finnish_, Proceedings of the Sixth International Conference Baltic HLT.
 1. **Tommi A Pirinen** (2014), _Weighted Finite-State Methods for
   Spell-Checking and Correction_, PhD thesis
 1. **Tommi A Pirinen** (2014), _State-of-the-Art in Weighted
@@ -55,6 +59,7 @@ This list is most likely not complete, please suggest additions if you have any.
    translation with post-processing morpheme prediction_, in Proceedings of
    the 49th Annual Meeting of the Association for Computational Linguistics:
    Human Language Technologies, ACL 2011.
+1. **Mozgovoy, Maxim** (2010) _Extensible dependency grammar for education: ideas and experiments_, J Converg (JoC) 1.1
 1. **Ann Clifton, Anoop Sarkan**, _Morphology Generation for Statistical Machine
    Translation_
 1. **Ann Clifton (2010)**. _Unsupervised Morphological Segmentation For
