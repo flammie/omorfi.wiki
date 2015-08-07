@@ -1,8 +1,10 @@
 # Introduction #
 
+*This is a development documentation, includes rationale and annotation guideline for Finnish, kind of, if you are interested in how's and why's of omorfi's tag sets.*
+
 This documentation describes all available data in the database that can be turned into analysis tags using e.g. python scripting. This is a superset of tags needed for applications we create, and standard or historical tag formats we support. To support a lot of applications there's a lot of data, some is linguistically relevant, some related to historical software, to one specific application, and so on. Each application user will decide which data to use and how to format the analyses, if data is lacking for what you would want to create, send a _bug report_.
 
-The practical tag sets in the omorfi analysers are configurable using `configure` options, for details, use `--help` switch. The default tag format is ftb3, that tries to emulate FTB3.1 standard. Some of the other formattings are made to be used in other omorfi repositories: For apertium style analysis tags refer to apertium-fin-eng pair in [apertium’s version control repository](http://www.sf.net/p/apertium/code). For something resembling a bit of twol or old cg, see [giellatekno repository at Tromsø University](http://giellatekno.uit.no).
+The actual tag sets in the omorfi analysers are configurable using `configure` options, for details, use `--help` switch. Depending on versions, a number of formats are supported: ftb3.1 for FinnTreeBank standard, ftb1 for some other FinnTreeBank standard, apertium for apertium exports and giella for giellatekno exports. For apertium style analysis tags the exported lexc's are in the apertium-fin project in [github apertium-fin](https://github.com/flammie/apertium-fin). The [fin in giellatekno repository at Tromsø University](http://giellatekno.uit.no) will probably be most familiar to those who have learnt the tradtional style finite-state morphologies.
 
 The data that is available for use in the analyses is stored in database that is currently a set of tsv files. Main database is just lemmas with inflectional class, optional data is collection of details added to individual word entries. The analyses that are coming from suffixes (or morphological processes) are stored in another bunch of databases, currently tsv files just as well.
 
@@ -12,8 +14,9 @@ The data that is available for use in the analyses is stored in database that is
 
 There are few different ways to approach morphological analysis that affect both how the data is arranged and how it is serialised. When one form of word or certain suffix lacks information that is present in other words, i.e. the information is underdefined. E.g. if _foo_ could be analysed either as `A` form of word _foo_ or `B` form of word _foo_, it depends on the application whether to analyse it as one result `foo A-or-B`, or two results `foo A`, `foo B`. To support both approaches the data that can be used to define analysis strings in here may have duplicated lines, fields or entries, and it is up to tag set writer to discard, or duplicate, the data in the pre-processing or post-processing phase.
 
-# The analysis of the word itself: Dictionary reference or invented forms #
+If the surface form for the analyses A and B are the same, the evidence for different analyses can come from different sources: analogy from another related word class or inflectional pattern, syntax, semantics, or history of Finnish grammars. We try to describe the problem cases here with examples.
 
+# Word ID or Lemma #
 
 In the analyses used with omorfi, the lemma systematically refers to root form of word as it is presented in original lexical data source. For data of Nykysuomen sanalista this means the word form you can use to look it up from Kielitoimiston sanakirja, i.e. the official dictionary. This is not a unique string since there are some words of different origins that share the same base form (or all forms).
 
@@ -22,33 +25,39 @@ It is possible to get multiple word entry references in one analysis because of 
 For both derivations and compounding it is possible to reveal or hide the original formation in the analysis level, for example a compund _banaaninkuljetus_ is
 composed of two words, _banaani_ and _kuljetus_, former being genitive and latter either a regular noun, or derived from verb _kuljettaa_. It depends largely on the application what information is needed, e.g. the potential analyses might have references to any of the word-forms {banaaninkuljetus, banaanin#kuljetus, banaani, kuljetus, kuljettaa}.
 
-# Analysis of word's classes: Part-of-speech, syntax, semantics and everything else #
+**The rationale** for prefering the forms found in the database is clear: with most systems you cannot encode endless amount of data in the actual analyser, so using the word's base form as a reference will be a way to query additional information. Most real-world applications will need this, on the contrary, having invented base forms only benefits the human readability of the analyses, which is at best quite contrived use case. The applications that can make use of proper base forms as reference: intelligent dictionaries, syntactic analysis, machine translation, information extraction, ... 
+
+# POS and other lexical features #
 
 Part of speech is a generic classification of a word in morphological analyser. There are different approaches to parts-of-speech depending on format, so there's a lot of data to support these analyses. There can be anything from 0 to dozen of these analyses, they are relate to the lexeme itself, the root morph, and typically an analyser will display them next to the word-form.
 
-The basic _coarse_ POS analyses are drawn from inflectional data, this would consist three classes: **verbal**, **nominal** and **particle** (the wastebucket). The verbs are identified by personal, temporal, modal and infinite inflection. The nominals are identified by numeral and case inflection. The others are, apart from being **the rest**, identified by defective or missing inflection.
+The _coarse_ POS analyses are drawn from inflectional data, this would consist three classes: **verbal**, **nominal** and **particle** (anything else). The verbs are identified by personal, temporal, modal and infinite inflection. The nominals are identified by numeral and case inflection. The others are, apart from being **the rest**, identified by defective or missing inflection.
 
 These three classes are often divided to more classes. Some of these can be drawn from inflection or derivation, others are syntactic, semantic or based on traditions.
 
-Somewhat morphologically we can do following divisions:
+Somewhat morphologically we can do following quite traditional classification:
 
-The _nominals_ consist of **nouns** (substantiivi), **adjectives**, **pronouns** and **numerals**. Nouns have the basic set of case affixes, possessives and clitics and can compound. Adjectives can have all suffixes that nouns, and also comparative derivations. Adjective possessives and adjective initial compounds are rare. _Adjectives that do not inflect are particles in the inflection classes_. Pronouns have limited set of cases, usually only singulars or plurals per word id. Pronouns do not compound, usually do not have possessives and so on. Pronouns are morphologically heterogeneous group. Numerals form rather peculiar compounds, but are otherwise do not have morphological features apart from nominal features. Verbs are homogeneous and clear cut morphological group. Only real exception is the negation verb _ei_ with limited inflection. The _particles_ is very heterogeneous class of words, but morphologically there is little variation. **Adpositions** commonly have possessive suffixes, **adverbs** rarely, **interjections** can do whatever. Most of **conjunctions** do not have even clitics. Many of **adverbs** and **adpositions** are forms of current or historical nominals, this is why they have some inflections too. And **-sti** adverbs have also their own inflection. All of these little details can be used as tags in the analyser. Also: the **pro** words are not limited to pronouns, that is, pronouns is not independent, complementary classification like other common pos classes are.
+_Nominals_ consist of **nouns** (substantiivi), **adjectives**, **pronouns** and **numerals**. Nouns have the basic set of case affixes, possessives and clitics and can compound. Adjectives can have all suffixes that nouns, and also comparative derivations. Adjective possessives and adjective initial compounds are rare. _Adjectives that do not inflect are particles in the inflection classes_. Pronouns have limited set of cases, usually only singulars or plurals per word id. Pronouns do not compound, usually do not have possessives and so on. Pronouns are morphologically heterogeneous group. Numerals form rather peculiar compounds, but are otherwise do not have morphological features apart from nominal features. 
+
+_Verbs_ are homogeneous and clear cut morphological group. Only real exception is the negation verb _ei_ with limited inflection. 
+
+_Particles_ is very heterogeneous class of words, but morphologically there is little variation. **Adpositions** commonly have possessive suffixes, **adverbs** rarely, **interjections** can do whatever. Most of **conjunctions** do not have even clitics. Many of **adverbs** and **adpositions** are forms of current or historical nominals, this is why they have some inflections too. And **-sti** adverbs have an inflection pattern completely different from the rest. All of these little details can be used as tags in the analyser. Also: there are **pro** words thar are strictly speaking not pronouns, but pro-adverbs (siten) and pro-adjectives (sellainen), the pro feature in Finnish is quite independent of the part of speech.
 
 Some classifications can replace or extend noun category with class of **proper** nouns, or names. Proper nouns do have full inflectional morphology exactly as other nouns, but work slightly differently in derivation and compounding. Some capitalised nouns may also lose capitalisation in derivation.
 
 
-Numerals have functional subcategories for semantics. Commonly used is classes of **cardinals** and **ordinals**.
+Numerals have functional subcategories for semantics. Commonly used is classes of **cardinals** and **ordinals**. Some debate that ordinal numerals are adjectives.
 
-Pronouns are divided into semantic classes by use. The classification is fully copied from the modern grammar: **personal**, **demonstrative**, **interrogative**, **relative**, **quantifier**, **reflexive**, **reciprocal**, **indefinite**, **interrogative**.
+Pronouns are divided into semantic classes by use. The classifications available are fully copied from the VISK: **personal**, **demonstrative**, **interrogative**, **relative**, **quantifier**, **reflexive**, **reciprocal**, **indefinite**, **interrogative**. Indefinite is used differently in old and new grammars.
 
-**Warning**: Some grammars use even more classes for semantics. Some pro words that are not noun references may or may not be pronouns.
+**Warning**: Some grammars use even more classes for semantics.
 
-The shortened word-forms can be marked with **acronym** or **abbreviation** analyses.
+The shortened word-forms can be marked with **acronym** or **abbreviation** analyses. Acronyms generally are letter initialisms and inflected with a colon, abbreviations often end in full stop and cannot be inflected. Acronyms and abbreviations may also be analysed as a form of underlying read-out form.
 
-Ad words are typically derived or inflected word forms with lexicalised meanings and defective inflection patterns. **Habitive** adverbs (e.g. mainly **sti** derivation, but not all) have comparation and clitics, **locative** adverbs have partial locative cases, possessives and clitics, **temporal** adverbs have only clitics.  **Prolatives** (_teitse_) and similar (e.g. _yli_ ~ _ylitse_) may only have clitics as well.  Lots of inflected forms of ad words is further lexicalised into more ad words.  **Intensifying** ad words might not assume clitics at all.
+Ad words are typically derived or inflected word forms with lexicalised meanings and defective inflection patterns; the apparent inflectional endings can be used as lexicalised tags. **Manner** adverbs (e.g. mainly **sti** derivation, but not all) have comparation and clitics, **locative** adverbs have partial locative cases, possessives and clitics, **temporal** adverbs have only clitics.  **Prolatives** (_teitse_) and similar (e.g. _yli_ ~ _ylitse_) may only have clitics as well.  Lots of inflected forms of ad words is further lexicalised into more ad words.  **Intensifying** ad words might not assume clitics at all.
 
 Ad words are all morphologically particles. Syntactically, adpositions must have a complement or possessive suffix, usually a genitive, as in: _puun takana_,
-_talon edessä_. Adverbs modify verbs as an adjunct, and it is imaginable that they do not relate to any other specific word in the clause, or even the verb. ad words that modify something beyond noun phrase, verb or _clause_, can be analysed as adadjectives, adadverbs (ada) etc.
+_talon edessä_. Adverbs modify verbs as an adjunct, and it is imaginable that they do not relate to any other specific word in the clause, or even the verb. ad words that modify something beyond noun phrase, verb or _clause_, can be analysed as adadjectives, adadverbs (ada) etc
 
 The adpositions are further sub-categorised along their syntactic behaviour, to prepositions and postposition. The prepositions appear in front of the adpositional phrase and postpositions in back. Many of the adpositions can appear in both.
 
@@ -121,7 +130,7 @@ Certain nominal cases have multiple surface forms, which some applications need 
 
 ### Examples of nominal suffixes ###
 
-The fields in inflectional data now have combinations like `Nsg|Xnom` for singular nominative without affix, `Npl|Xall` alongside _i>lle_ for plural allative and `ND|Xcom` for underspecified comitative. These might be serialised in the word-forms _talo_, _taloille_, _taloine_ as `talo+N+Sg+Nom`, `talo+N+Pl+All` and `talo+N+Com`. Here the tag set designer has decided not to write anything in underdefined case; it could've been duplicated as two analyses `talo+N+Sg+Com`, `talo+N+Pl+Com`, if next software in pipeline was e.g. disambiguator, or explicitly stated as `talo+N+ND+Com`, if next software in pipeline was able to realise underspecifiedd tags.
+The fields in inflectional data now have combinations like `Nsg|Xnom` for singular nominative without affix, `Npl|Xall` alongside _i>lle_ for plural allative and `ND|Xcom` for underspecified comitative. These might be serialised in the word-forms _talo_, _taloille_, _taloine_ as `talo+N+Sg+Nom`, `talo+N+Pl+All` and `talo+N+Com`. Here the tag set designer has decided not to write anything in underdefined case; it could've been duplicated as two analyses `talo+N+Sg+Com`, `talo+N+Pl+Com`, if next software in pipeline was e.g. disambiguator, or explicitly stated as `talo+N+ND+Com`, if next software in pipeline was able to realise underspecified tags.
 
 The possessives are in separate part of the implementation. There's no distinction between singular or plural third possessive, therefore `Opl3`, `Osg3` or `O3` may be serialised as needed, that is, a word-form _talonsa_ might only have analysis like `talo+N+Sg+Nom+Px3` or both analyses `talo+N+Sg+Nom+PxSg3`, `talo+N+Sg+Nom+PxPl3`.
 
@@ -193,7 +202,7 @@ Personal ending of verb defines the seven possible values, six for the **singula
 
 #### Tempus or Modus ####
 
-Verbs may inflect to mark up tense or mood, which is mutually exclusive. The generic passed time is **past** and generic non-past is **present**. Finite verb forms inflect to mark up moods. Mood can be included in analyses, even with unmarked **indicative**. Other moods are **imperative**, **potential** and **conditional**. It is possible to include archaic and marginal moods like **optative** and **eventive** too.
+Verbs may inflect to mark up tense or mood, which is mutually exclusive. The generic passed time is **past** and generic non-past is **present**. Finite verb forms inflect to mark up moods. Mood can be included in analyses, even with unmarked **indicative**. Other moods are **imperative**, **potential** and **conditional**. It is possible to include archaic and marginal moods like **optative** and **eventive** too. Present and past tense appear only in indicative, so their combined tags may be collapsed to create systematic tagset with complementary distribution of forms and tags.
 
 **References**:
   * [VISK § 112](http://scripta.kotus.fi/visk/sisallys.php?p=112)
@@ -315,8 +324,7 @@ Many lexical sources seem to record notes of style or area of usage with the wor
 
 Some analysers use other dictionary classifications, e.g. one in official dictionary uses numbers and letters that can be included in these analyses. Also homonym number can be used to tell words with same lemma apart.
 
-  * eferences**:
-  * [gives a short introduction to inflection and paradigms of Finnish](http://scripta.kotus.fi/visk/sisallys.php?p=63)**
+  * **References**: [a short introduction to inflection and paradigms of Finnish](http://scripta.kotus.fi/visk/sisallys.php?p=63)**
 
 ## Semantics ##
 
@@ -327,9 +335,3 @@ Some semantic tags can be turned on from configuration. These are collected in d
 Some proper noun classes can be turned on from configuration. These are collected in database on per lemma basis.
 
 ## Other analyses ##
-
-
-
-<a href='Hidden comment: 
-vim: set ft=googlecodewiki:
-'></a>
