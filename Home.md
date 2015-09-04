@@ -30,7 +30,7 @@ The formats we produce are (links to free open source implementations included):
 The main point of up-to-date documentation is this wiki. 
 
 1. [Versions and download info](Releases)
-2. [README](README)
+2. [README](https://github.com/flammie/omorfi#omorfiopen-morphology-of-finnish)
 3. [Python API](Python-API) / [Java API](Java-API)
 4. [Lexical statistics](Lexical_statistics), [coverage tests](Coverages)
 5. [Analysis tags](Tag-formats), [Design "principles" for tags](Tagging-possibilities)
