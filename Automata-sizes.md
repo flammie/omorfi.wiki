@@ -179,3 +179,127 @@ These are in ascending order of tiem since I >> them to the end of the file.
 | average input ambiguity |  1.000000 |
 | average output ambiguity |  1.001859 |
 
+
+## 2015-09-04 sizes
+
+### ../src/generated/omorfi-omor.analyse.hfst 
+
+| *Feature* | *Value* |
+|:----------|--------:|
+| file size | 22M |
+| states |  442471 |
+| arcs |  953519 |
+| average arcs per state |  2.154986 |
+| average input epsilons per state |  0.337575 |
+| average input ambiguity |  1.125778 |
+| average output ambiguity |  1.085401 |
+
+### ../src/generated/omorfi-omor.generate.hfst 
+
+| *Feature* | *Value* |
+|:----------|--------:|
+| file size | 22M |
+| states |  442552 |
+| arcs |  936005 |
+| average arcs per state |  2.115017 |
+| average input epsilons per state |  0.068790 |
+| average input ambiguity |  1.067308 |
+| average output ambiguity |  1.128531 |
+
+### ../src/generated/omorfi-omor.lexc.hfst 
+
+| *Feature* | *Value* |
+|:----------|--------:|
+| file size | 20M |
+| states |  442028 |
+| arcs |  930242 |
+| average arcs per state |  2.104487 |
+| average input epsilons per state |  0.064976 |
+| average input ambiguity |  1.064522 |
+| average output ambiguity |  1.121211 |
+
+### ../src/generated/omorfi-ftb3.analyse.hfst 
+
+| *Feature* | *Value* |
+|:----------|--------:|
+| file size | 35M |
+| states |  431151 |
+| arcs |  1635723 |
+| average arcs per state |  3.793852 |
+| average input epsilons per state |  0.541439 |
+| average input ambiguity |  1.192366 |
+| average output ambiguity |  1.297094 |
+
+### ../src/generated/omorfi-ftb3.generate.hfst 
+
+| *Feature* | *Value* |
+|:----------|--------:|
+| file size | 23M |
+| states |  452112 |
+| arcs |  972277 |
+| average arcs per state |  2.150522 |
+| average input epsilons per state |  0.042733 |
+| average input ambiguity |  1.052337 |
+| average output ambiguity |  1.085213 |
+
+### ../src/generated/omorfi-ftb3.lexc.hfst 
+
+| *Feature* | *Value* |
+|:----------|--------:|
+| file size | 20M |
+| states |  451705 |
+| arcs |  935438 |
+| average arcs per state |  2.070905 |
+| average input epsilons per state |  0.038946 |
+| average input ambiguity |  1.016213 |
+| average output ambiguity |  1.060144 |
+
+### ../src/generated/omorfi.accept.hfst 
+
+| *Feature* | *Value* |
+|:----------|--------:|
+| file size | 185M |
+| states |  535827 |
+| arcs |  8682596 |
+| average arcs per state |  16.204103 |
+| average input epsilons per state |  0.000000 |
+| average input ambiguity |  1.103236 |
+| average output ambiguity |  1.103236 |
+
+### ../src/generated/omorfi.lemmatise.hfst 
+
+| *Feature* | *Value* |
+|:----------|--------:|
+| file size | 35M |
+| states |  431151 |
+| arcs |  1635723 |
+| average arcs per state |  3.793852 |
+| average input epsilons per state |  0.541439 |
+| average input ambiguity |  1.192366 |
+| average output ambiguity |  1.326331 |
+
+### ../src/generated/omorfi.segment.hfst 
+
+| *Feature* | *Value* |
+|:----------|--------:|
+| file size | 22M |
+| states |  394463 |
+| arcs |  910218 |
+| average arcs per state |  2.307486 |
+| average input epsilons per state |  0.215300 |
+| average input ambiguity |  1.011443 |
+| average output ambiguity |  1.025282 |
+
+### ../src/generated/omorfi.tokenise.hfst 
+
+| *Feature* | *Value* |
+|:----------|--------:|
+| file size | 22K |
+| states |  18 |
+| arcs |  1078 |
+| average arcs per state |  59.888889 |
+| average input epsilons per state |  0.888889 |
+| average input ambiguity |  1.000000 |
+| average output ambiguity |  1.001859 |
+
+

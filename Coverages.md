@@ -2,7 +2,11 @@
 
 This page contains semi-automatically run test results for omorfi. The results have been achieved by running free corpora, such as Wikipedia, project gutenberg ebooks, jrc-acquis, FinnTreeBank 3.1 and Turku Dependency Treebank. The results are given for the _stable versions_ at the given date. The tokenisation is not stable so some of the mistakes are often artifacts of different tokenisation approaches, e.g., http may be a part of a URL.
 
-
+* [2013-03-19](#2013-03-19)
+* [2013-04-17](#2013-04-17)
+* [2014-10-14](#2014-10-14)
+* [2015-03-26](#2015-03-19-coverages)
+* [2015-09-04](#2015-09-04-coverages)
 
 # 2013-03-19 #
 
@@ -107,30 +111,30 @@ Token Coverage:93.5000 %
 Unique tokens: 1339272, misses: 543636
 Type Coverage:59.4100 %
 
-## 2015-03-26 coverages
+# 2015-03-26 coverages
 
-### europarl-v7.fi-en.fi
+## europarl-v7.fi-en.fi
 
 | Feature | Missed | Coverage | All |
 |:--------|-------:|---------:|----:|
 | Tokens  | 338810 |  99.1000 % | 37616194 |
 | Types   | 32593 | 95.8200 % | 778361 |
 
-### fiwiki-latest-pages-articles
+## fiwiki-latest-pages-articles
 
 | Feature | Missed | Coverage | All |
 |:--------|-------:|---------:|----:|
 | Tokens  | 3926532 |  93.4700 % | 60129188 |
 | Types   | 404763 | 87.7300 % | 3297519 |
 
-### ftb3.1
+## ftb3.1
 
 | Feature | Missed | Coverage | All |
 |:--------|-------:|---------:|----:|
 | Tokens  | 2440935 |  96.8100 % | 76369439 |
 | Types   | 205124 | 87.5600 % | 1648417 |
 
-### gutenberg-fi
+## gutenberg-fi
 
 | Feature | Missed | Coverage | All |
 |:--------|-------:|---------:|----:|
@@ -138,10 +142,47 @@ Type Coverage:59.4100 %
 | Types   | 147351 | 90.9300 % | 1623042 |
 
 
-### jrc-fi
+## jrc-fi
 
 | Feature | Missed | Coverage | All |
 |:--------|-------:|---------:|----:|
 | Tokens  | 2752471 |  94.2300 % | 47687902 |
 | Types   | 229089 | 82.9000 % | 1339269 |
+
+# 2015-09-04 coverages
+
+## europarl-v7.fi-en.fi
+
+| Feature | Missed | Coverage | All |
+|:--------|-------:|---------:|----:|
+| Tokens  | 336523 |  99.1100 % | 37616194 |
+| Types   | 32438 | 95.8400 % | 778361 |
+
+## fiwiki-latest-pages-articles
+
+| Feature | Missed | Coverage | All |
+|:--------|-------:|---------:|----:|
+| Tokens  | 4180477 |  93.2600 % | 61976241 |
+| Types   | 418540 | 87.6000 % | 3373292 |
+
+## ftb3.1
+
+| Feature | Missed | Coverage | All |
+|:--------|-------:|---------:|----:|
+| Tokens  | 2437369 |  96.8100 % | 76369439 |
+| Types   | 204934 | 87.5700 % | 1648418 |
+
+## gutenberg-fi
+
+| Feature | Missed | Coverage | All |
+|:--------|-------:|---------:|----:|
+| Tokens  | 1435755 |  97.2300 % | 51666227 |
+| Types   | 161772 | 90.8500 % | 1766877 |
+
+## jrc-fi
+
+| Feature | Missed | Coverage | All |
+|:--------|-------:|---------:|----:|
+| Tokens  | 2750893 |  94.2400 % | 47687902 |
+| Types   | 229007 | 82.9100 % | 1339270 |
 
