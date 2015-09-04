@@ -27,18 +27,43 @@ The formats we produce are (links to free open source implementations included):
 
 ## Documentation
 
-The main point of up-to-date documentation is this wiki. 
+The main point of up-to-date documentation is this wiki. You should find list of
+all pages from github navigations.
+
+Everyone should read at least versioning information and readme:
 
 1. [Versions and download info](Releases)
-2. [README](https://github.com/flammie/omorfi#omorfiopen-morphology-of-finnish)
-3. [Python API](Python-API) / [Java API](Java-API)
-4. [Lexical statistics](Lexical_statistics), [coverage tests](Coverages)
-5. [Analysis tags](Tag-formats), [Design "principles" for tags](Tagging-possibilities)
-6. [History of repositories](Timeline)
+1. [README](https://github.com/flammie/omorfi#omorfiopen-morphology-of-finnish)
 
-A subset of documents are maintained in the source tree, such as README in
-markdown format. A part of documentation is generated from database and source
-codes (APIs, lists of notations and keywords).
+If you wish to use omorfi in a serious application you probably found out from
+the README that a python or java API is the way to go:
+
+1. [Python API](Python-API)
+1. [Java API](Java-API)
+
+There's a mass of automatically generated statistics from each version of 
+omorfi:
+
+1. [Lexical statistics](Lexical-statistics)
+1. [Coverage tests](Coverages)
+1. [Missing word-forms by corpora](CoveragesTop100Deltas)
+1. [Faithfulness tests](Faithfulness-tests)
+1. [Speed](Speed-tests)
+1. [Automata sizes](Automata-sizes)
+
+The design principles of morphological analysis have been changed a dozen of
+times to accommodate various applications:
+
+1. [Analysis tags](tag-formats)
+1. [Design "principles" for tags](Tagging-possibilities)
+1. [Internal keys and codes](Paradigms-and-stuffs)
+
+More internal documentations:
+
+1. [Directory layout](Directory-layout)
+1. [Database struccture](Database-processing)
+
+And more...
 
 ## Contact
 
