@@ -22,8 +22,20 @@ DESCRIPTION
        -v, --verbose
               Print verbosely while processing
 
-       If no FILENAMEs are given, input is read from standard input.  This pro‐
-       gram uses hfst-lookup
+       -s, --segment SPOINT
+              segment on SPOINTs [default=ALL-STUB]
+
+       -m, --marker M
+              use M to mark segmentation points [default= ]
+
+       If  no  FILENAMEs are given, input is read from standard input.
+       If no SPOINTs are given, segmentation is  done  on  all  bound‐
+       aries,  except  STUB. Possible values are: WORD, MORPH, DERIVA‐
+       TION, NEWWORD, ETYM, STUB or ALL, corresponding to wB, MB,  DB,
+       WB,  XB, STUB and all of above.  If no markers are specified, a
+       single ASCII white space is  used.   Marker  can  be  arbitrary
+       string  not  containing  colons  or sed specials.  This program
+       uses hfst-lookup
 
 COPYRIGHT
        Copyright © 2015 Omorfi contributors Licence GPLv3: GNU  GPL  version  3

@@ -1,91 +1,95 @@
-Lexemes in database:
+# Statistics from the database as of (stable release version 20150326)
+
+Lexemes:
 
 ```
-$ wc -l src/lexical/lexemes/lexemes.tsv
-411868 src/lexical/lexemes/lexemes.tsv
-$ wc -l src/lexical/attributes/proper-classes.tsv
-273635 src/lexical/attributes/proper-classes.tsv
+$ wc -l src/lexemes.tsv 
+424229 src/lexemes.tsv
 ```
 
-
-Additional lexemes with case-by-case inflections (Kotus class 51):
+of which, proper nouns:
 
 ```
-$ sed -n 's/^\[WORD_ID=\([^]]*\).*/\1/p' src/morphology/hacks/51.lexc | sort | uniq | wc -l
-812
-$ sed -n 's/^\[WORD_ID=\([^]]*\).*\[POS=\([^]]*\).*/\1 \2/p' src/morphology/hacks/51.lexc | sort | uniq | cut -f2 -d' ' |
- sort | uniq -c
-     99 NOUN
-    705 NUMERAL
-      8 VERB
+$ wc -l src/attributes/proper-classes.tsv 
+273612 src/attributes/proper-classes.tsv
 ```
 
 Lexemes per morphological word-class:
 
 ```
-$ cut -f2 src/lexical/lexemes/lexemes.tsv | sed 's/^\W*\([A-Z]\+\)_.*/\1/' | sort | uniq -c
-  18767 A
-   2560 ACRO
- 372131 N
-    195 NUM
-   7256 PCLE
-     78 PRON
-     42 SYMBOL
-  10881 V
+$ cut -f 3 src/lexemes.tsv | sed -e 's/_.*//' | sort | uniq -c
+  18790 A
+   3502 ACRO
+ 380296 N
+    901 NUM
+   9639 PCLE
+     85 PRON
+      2 PUNCT
+     59 SYMBOL
+  10946 V
+      8 X
 ```
 
 Lexemes in different particle classes:
 
 ```
-$ cut -f3 src/lexical/attributes/particle-classes.tsv | sed 's/.*=\([^|]*\).*/\1/' | sort | uniq -c
-    483 Abbreviation
-    475 Adposition
-   5666 Adverb
-     84 Conjunction
-    341 Interjection
-     14 Qualifier [=Adjective]
-    465 Unspecified [=Particle]
+$ cut -f 4 src/attributes/particle-classes.tsv | sed -e 's/|.*//' |sort | uniq -c
+    485 abbreviation
+    477 adposition
+   5680 adverb
+     81 conjunction
+    364 interjection
+      1 particle
+     14 qualifier
+    458 unspecified
 ```
 
 Paradigms per morphological word-class:
 
 ```
-$ cut -f2 src/lexical/lexemes/lexemes.tsv | tr -d '"[],'\' | tr ' ' '\n' | sort | uniq | sed 's/_.*//' | sort | uniq -c
-    127 A
-     45 ACRO
-    564 N
-     25 NUM
-     23 PCLE
-     51 PRON
-    220 V
-  [1055]
+$ cut -f 3 src/lexemes.tsv | sort | uniq | sed -e 's/_.*//' | sort | uniq -c
+    130 A
+     46 ACRO
+    679 N
+      1 new
+    730 NUM
+     24 PCLE
+     52 PRON
+      1 PUNCT
+      2 SYMBOL
+    224 V
+      8 X
 ```
 
 Stem variations per class:
 
 ```
-$ wc -l src/lexical/continuations/*-stems.tsv
-  1040 src/lexical/continuations/acronym-stems.tsv
-   640 src/lexical/continuations/adjective-stems.tsv
-   669 src/lexical/continuations/digit-stems.tsv
-  1785 src/lexical/continuations/noun-stems.tsv
-    87 src/lexical/continuations/numeral-stems.tsv
-   418 src/lexical/continuations/pronoun-stems.tsv
-  1110 src/lexical/continuations/verb-stems.tsv
-  5749 total
+$ wc -l src/continuations/*-stems.tsv
+  20729 src/continuations/51-stems.tsv
+     85 src/continuations/acronym-stems.tsv
+    713 src/continuations/adjective-stems.tsv
+    669 src/continuations/digit-stems.tsv
+   1950 src/continuations/noun-stems.tsv
+     89 src/continuations/numeral-stems.tsv
+     30 src/continuations/particle-stems.tsv
+    424 src/continuations/pronoun-stems.tsv
+     61 src/continuations/symbol-stems.tsv
+   1144 src/continuations/verb-stems.tsv
+  25894 yhteensä
 ```
 
 Inflectional affix sets:
 
 ```
-$ wc -l src/lexical/continuations/*-inflections.tsv
-   79 src/lexical/continuations/acro-inflections.tsv
-  256 src/lexical/continuations/adjective-inflections.tsv
-   81 src/lexical/continuations/digit-inflections.tsv
-  240 src/lexical/continuations/noun-inflections.tsv
-  175 src/lexical/continuations/numeral-inflections.tsv
-  125 src/lexical/continuations/particle-inflections.tsv
-  332 src/lexical/continuations/pronoun-inflections.tsv
-  453 src/lexical/continuations/verb-inflections.tsv
- 1741 total
+$ wc -l src/continuations/*-inflections.tsv
+   207 src/continuations/acro-inflections.tsv
+   347 src/continuations/adjective-inflections.tsv
+    81 src/continuations/digit-inflections.tsv
+   333 src/continuations/noun-inflections.tsv
+   197 src/continuations/numeral-inflections.tsv
+    99 src/continuations/particle-inflections.tsv
+   381 src/continuations/pronoun-inflections.tsv
+    83 src/continuations/symbol-inflections.tsv
+   540 src/continuations/verb-inflections.tsv
+  2268 yhteensä
 ```
