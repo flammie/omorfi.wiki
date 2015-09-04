@@ -70,13 +70,15 @@ And more...
 
 If you want to discuss about omorfi in Finnish or English, the IRC channels
 [#omorfi](irc://Freenode/#omorfi) and [#hfst](irc://Freenode/#hfst) on Freenode
-are available for immediate chats. The google group discussion list
-omorfi-devel@groups.google.com can also be used, it may require subscription
-but is very low volume. If, for some reason, you wish to discuss in private,
-authors’ private emails can be used as contact, but prefer public chats for
-general usage etc., questions as the archive of frequently asked questions will
-surely benefit everyone. For bug reports use the issue functionality on this
-site, or even pull requests.
+are available for immediate chats ([Freenode webchat
+here](https://webchat.freenode.net/)). The google group discussion list
+omorfi-devel@groups.google.com ([Google groups web interface
+here](https://groups.google.com/forum/#!forum/omorfi-devel)) can also be used,
+it may require subscription but is very low volume. If, for some reason, you
+wish to discuss in private, authors’ private emails can be used as contact, but
+prefer public chats for general usage etc., questions as the archive of
+frequently asked questions will surely benefit everyone. For bug reports use
+the issue functionality on this site, or even pull requests.
 
 ## Alternatives of omorfi
 
