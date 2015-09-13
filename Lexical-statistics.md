@@ -1,10 +1,10 @@
-# Statistics from the database as of (stable release version 20150326)
+# Statistics from the database as of (stable release version 20150904)
 
 Lexemes:
 
 ```
 $ wc -l src/lexemes.tsv 
-424229 src/lexemes.tsv
+424259 src/lexemes.tsv
 ```
 
 of which, proper nouns:
@@ -18,15 +18,16 @@ Lexemes per morphological word-class:
 
 ```
 $ cut -f 3 src/lexemes.tsv | sed -e 's/_.*//' | sort | uniq -c
-  18790 A
-   3502 ACRO
- 380296 N
+  18791 A
+   3499 ACRO
+ 380315 N
+      1 new
     901 NUM
-   9639 PCLE
+   9643 PCLE
      85 PRON
       2 PUNCT
      59 SYMBOL
-  10946 V
+  10955 V
       8 X
 ```
 
@@ -64,8 +65,7 @@ $ cut -f 3 src/lexemes.tsv | sort | uniq | sed -e 's/_.*//' | sort | uniq -c
 Stem variations per class:
 
 ```
-$ wc -l src/continuations/*-stems.tsv
-  20729 src/continuations/51-stems.tsv
+$ wc -l src/continuations/*-stems.tsv  20729 src/continuations/51-stems.tsv
      85 src/continuations/acronym-stems.tsv
     713 src/continuations/adjective-stems.tsv
     669 src/continuations/digit-stems.tsv
@@ -74,8 +74,8 @@ $ wc -l src/continuations/*-stems.tsv
      30 src/continuations/particle-stems.tsv
     424 src/continuations/pronoun-stems.tsv
      61 src/continuations/symbol-stems.tsv
-   1144 src/continuations/verb-stems.tsv
-  25894 yhteensä
+   1145 src/continuations/verb-stems.tsv
+  25895 total
 ```
 
 Inflectional affix sets:
@@ -85,11 +85,11 @@ $ wc -l src/continuations/*-inflections.tsv
    207 src/continuations/acro-inflections.tsv
    347 src/continuations/adjective-inflections.tsv
     81 src/continuations/digit-inflections.tsv
-   333 src/continuations/noun-inflections.tsv
+   334 src/continuations/noun-inflections.tsv
    197 src/continuations/numeral-inflections.tsv
     99 src/continuations/particle-inflections.tsv
    381 src/continuations/pronoun-inflections.tsv
     83 src/continuations/symbol-inflections.tsv
-   540 src/continuations/verb-inflections.tsv
-  2268 yhteensä
+   544 src/continuations/verb-inflections.tsv
+  2273 total
 ```
