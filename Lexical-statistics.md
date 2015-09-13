@@ -14,6 +14,20 @@ $ wc -l src/attributes/proper-classes.tsv
 273612 src/attributes/proper-classes.tsv
 ```
 
+Lexemes per origin:
+
+```
+$ cut -f 4 src/lexemes.tsv | sort | uniq -c | sort -nr
+ 265048 unihu
+  96563 kotus
+  31392 finnwordnet
+  23193 unk
+   7704 ftb3
+    214 fiwiktionary
+    136 omorfi
+      8 joukahainen
+```
+
 Lexemes per morphological word-class:
 
 ```
