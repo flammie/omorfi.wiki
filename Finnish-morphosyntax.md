@@ -16,9 +16,35 @@ things (added on as-needed basis).
 
 ## Lemma form?
 
-Omorfi uses word_id to denote a word-form that is in the lexical database. Some
-applications generate word-forms that may be linguistically more relevant, when
-resolving derivations and compounds for example. 
+In morphological analyses, it is customary to identify the word somehow, with a
+*lemma*, a *dictionary form*, an id *number* (e.g. in wordnet?) or such.
+Omorfi by default uses a *word id* to denote a word-form that is in the lexical
+database.
+```
+> talon
+[WORD_ID=talo][POS=NOUN][NUM=SG][CASE=GEN]
+> mies
+[WORD_ID=mies][POS=NOUN][NUM=SG][CASE=NOM]
+> talonmies
+[WORD_ID=talonmies][POS=NOUN][NUM=SG][CASE=NOM]
+[WORD_ID=talo][POS=NOUN][NUM=SG][CASE=GEN][BOUNDARY=COMPOUND][WORD_ID=mies][POS=NOUN][NUM=SG][CASE=NOM]
+```
+
+This will tell us that all three words are in the dictionary: *talo* "house",
+*mies* (man) and *talonmies* (janitor), as well as the fact that the compound
+is made of just *talo+mies* (man of the house). 
+
+For some applications it is detrimental to know how word is formed and that it
+is in the database, those will not use word id's, but hypothetical lemma.
+
+```
+> talonmies
+talon#mies N Nom Sg
+talon#mies N Nom Sg
+```
+
+I (flammie) find this more problematic, for one, there's no information left
+of what *talon* is anymore, could be Engl. 'talon' for all we know.
 
 ## Adverb or adposition
 
