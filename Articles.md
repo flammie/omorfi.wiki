@@ -24,8 +24,11 @@ or other version control system identification (such as git hash).
 
 # Papers using omorfi #
 
-This list is most likely not complete, please suggest additions if you have any.
+This list is most likely not complete, please suggest additions (or removals) if you have any. 
 
+1. **Raphael Rubino, Tommi Pirinen, Miquel Esplà-Gomis, Nikola Ljubešić, Sergio Ortiz Rojas, Vassilis Papavassiliou, Prokopis Prokopidis and Antonio Toral** (2015), _Abu-MaTran at WMT 2015 Translation Task: Morphological Segmentation and Web Crawling_ at WMT2015
+1. **Lane Schwartz, Bill Bryce, Chase Geigle, Sean Massung, Yisi Liu, Haoruo Peng, Vignesh Raja, Subhro Roy and Shyam Upadhyay** (2015), _The University of Illinois submission to the WMT 2015 Shared Translation Task_ at WMT2015
+1. **Jörg Tiedemann, Filip Ginter and Jenna Kanerva** (2015) _Morphological Segmentation and OPUS for Finnish-English Machine Translation_ at WMT2015
 1. **Sampo Pyysalo** (2015) _Universal Dependencies for Finnish_, In: Nordic Conference of Computational Linguistics NODALIDA
 1. **Silfverberg, Miikka, and Jack Rueter** (2015) _Can Morphological Analyzers Improve the Quality of Optical Character Recognition?._ in: First International Workshop of Computational Linguistics for Uralic Languages, Septentrio Conference Series. No. 2, 2015.
 1. **Eetu Mäkelä**. (2014) _Combining a rest lexical analysis web service with sparql for mashup semantic annotation from text_. In: The Semantic Web: ESWC 2014 Satellite Events.
