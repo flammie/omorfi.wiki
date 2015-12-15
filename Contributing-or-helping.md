@@ -1,6 +1,6 @@
 # Introduction #
 
-Omorfi is a data-driven analyser of Finnish language. A lot of manual labour is required to keep currently around 300,000 word entries in database up-to-date. Here are some ways to participate.
+Omorfi is a knowledge-driven analyser of Finnish language. A lot of manual labour is required to keep currently around 300,000 word entries in database up-to-date. Here are some ways to participate.
 
 # Wiktionary #
 
